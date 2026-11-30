@@ -8,8 +8,8 @@
 ## Stats
 - Start date: 2026-01-12
 - Restart date: 2026-11-01 (2026-02-02 이후 공백 후 재시작)
-- Current streak: 21
-- Total solved: 45 (E:29 / M:16 / H:0)
+- Current streak: 22
+- Total solved: 46 (E:29 / M:17 / H:0)
 
 ---
 
@@ -84,6 +84,7 @@
 | 2026-11-27 | 207 | Course Schedule | Medium | Python | 30 min | `AC` | `Graph` `BFS/DFS` | 선수과목 수가 0인 과목부터 들으며 후속과목의 수를 줄이고, 들은 과목 수를 전체와 비교했다 |
 | 2026-11-28 | 344 | Reverse String | Easy | Python | 10 min | `AC` | `Two Pointers` `String` | 양 끝 포인터를 안쪽으로 좁히며 서로 다른 값이면 임시 변수로 교환했다 |
 | 2026-11-29 | 383 | Ransom Note | Easy | Python | 10 min | `AC` | `HashMap` `String` | Counter 두 개로 글자 개수를 세어 ransomNote의 글자별 필요 개수가 magazine보다 많은지 비교했다 |
+| 2026-11-30 | 3 | Longest Substring Without Repeating Characters | Medium | Python | 20 min | `AC` | `Sliding Window` `HashMap` `String` | l, r 포인터로 윈도우를 넓히다 중복이 나오면 마지막 등장 위치 + 1 로 l을 옮겼다 |
 
 
 
