@@ -12,3 +12,4 @@
 | 136 | Single Number | Easy | 30분 소요(제한 20분). 처음 풀이(Counter)가 추가 공간 O(1) 조건을 못 지켰고, XOR 풀이는 힌트를 받고 도달 | 2026-11-30 |  |  |
 | 543 | Diameter of Binary Tree | Easy | 20분 소요(제한 20분), 개념 정리에 시간을 씀. 높이 반환 + left+right 갱신 패턴을 도움 없이 재현되는지 확인 | 2026-11-28 |  |  |
 | 207 | Course Schedule | Medium | 그래프 방향을 반대로 저장해 막혔고 힌트를 받아 도달. 복잡도를 O(n^2)/O(n)으로 잘못 분석(실제 O(V+E)/O(V+E)). 혼자 처음부터 재현되는지 확인 | 2026-12-02 |  |  |
+| 347 | Top K Frequent Elements | Medium | 주제는 Heap인데 sort로 풀어 O(n log n). heapq(O(n log k)) 또는 버킷 정렬(O(n))로 다시 풀기 | 2026-12-05 |  |  |
