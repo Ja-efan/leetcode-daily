@@ -8,8 +8,8 @@
 ## Stats
 - Start date: 2026-01-12
 - Restart date: 2026-11-01 (2026-02-02 이후 공백 후 재시작)
-- Current streak: 23
-- Total solved: 47 (E:29 / M:18 / H:0)
+- Current streak: 24
+- Total solved: 48 (E:29 / M:19 / H:0)
 
 ---
 
@@ -86,6 +86,7 @@
 | 2026-11-29 | 383 | Ransom Note | Easy | Python | 10 min | `AC` | `HashMap` `String` | Counter 두 개로 글자 개수를 세어 ransomNote의 글자별 필요 개수가 magazine보다 많은지 비교했다 |
 | 2026-11-30 | 3 | Longest Substring Without Repeating Characters | Medium | Python | 20 min | `AC` | `Sliding Window` `HashMap` `String` | l, r 포인터로 윈도우를 넓히다 중복이 나오면 마지막 등장 위치 + 1 로 l을 옮겼다 |
 | 2026-12-01 | 347 | Top K Frequent Elements | Medium | Python | 5 min | `AC` | `Heap` `HashMap` | Counter로 숫자별 개수를 세고 개수 기준으로 정렬해 뒤에서 k개를 뽑았다 |
+| 2026-12-02 | 739 | Daily Temperatures | Medium | Python | 30 min | `AC` | `Stack` | 아직 답을 못 찾은 날짜를 (인덱스, 온도)로 스택에 쌓고, 더 따뜻한 날이 오면 pop하며 일수를 기록했다 |
 
 
 
