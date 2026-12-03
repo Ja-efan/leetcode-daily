@@ -14,3 +14,4 @@
 | 207 | Course Schedule | Medium | 그래프 방향을 반대로 저장해 막혔고 힌트를 받아 도달. 복잡도를 O(n^2)/O(n)으로 잘못 분석(실제 O(V+E)/O(V+E)). 혼자 처음부터 재현되는지 확인 | 2026-12-02 |  |  |
 | 347 | Top K Frequent Elements | Medium | 주제는 Heap인데 sort로 풀어 O(n log n). heapq(O(n log k)) 또는 버킷 정렬(O(n))로 다시 풀기 | 2026-12-05 |  |  |
 | 739 | Daily Temperatures | Medium | 처음 풀이가 O(n^2)로 TLE, 스택 접근은 힌트를 받아 도달. 부등호 방향과 새 원소 push 누락 실수. 힌트 없이 대기 목록 개념을 떠올리고 같은 온도 처리를 맞추는지 확인 | 2026-12-06 |  |  |
+| 98 | Validate Binary Search Tree | Medium | 30분 소요. 범위를 좁혀 내려가는 방식을 혼자 다시 재현하는지 확인 | 2026-12-07 |  |  |
