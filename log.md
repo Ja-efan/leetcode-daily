@@ -8,8 +8,8 @@
 ## Stats
 - Start date: 2026-01-12
 - Restart date: 2026-11-01 (2026-02-02 이후 공백 후 재시작)
-- Current streak: 25
-- Total solved: 49 (E:29 / M:20 / H:0)
+- Current streak: 26
+- Total solved: 50 (E:29 / M:21 / H:0)
 
 ---
 
@@ -88,6 +88,7 @@
 | 2026-12-01 | 347 | Top K Frequent Elements | Medium | Python | 5 min | `AC` | `Heap` `HashMap` | Counter로 숫자별 개수를 세고 개수 기준으로 정렬해 뒤에서 k개를 뽑았다 |
 | 2026-12-02 | 739 | Daily Temperatures | Medium | Python | 30 min | `AC` | `Stack` | 아직 답을 못 찾은 날짜를 (인덱스, 온도)로 스택에 쌓고, 더 따뜻한 날이 오면 pop하며 일수를 기록했다 |
 | 2026-12-03 | 98 | Validate Binary Search Tree | Medium | Python | 30 min | `AC` | `Tree` `DFS` | 노드마다 허용 범위 (lower, upper) 를 넘겨주며, 왼쪽은 upper를 오른쪽은 lower를 현재 값으로 좁혀 확인했다 |
+| 2026-12-04 | 198 | House Robber | Medium | Python | 5 min | `AC` | `DP` | i번째까지의 최댓값을 dp[i] = max(dp[i-2] + nums[i], dp[i-1]) 로 채웠다 |
 
 
 
