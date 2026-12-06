@@ -8,8 +8,8 @@
 ## Stats
 - Start date: 2026-01-12
 - Restart date: 2026-11-01 (2026-02-02 이후 공백 후 재시작)
-- Current streak: 27
-- Total solved: 51 (E:30 / M:21 / H:0)
+- Current streak: 28
+- Total solved: 52 (E:31 / M:21 / H:0)
 
 ---
 
@@ -90,6 +90,7 @@
 | 2026-12-03 | 98 | Validate Binary Search Tree | Medium | Python | 30 min | `AC` | `Tree` `DFS` | 노드마다 허용 범위 (lower, upper) 를 넘겨주며, 왼쪽은 upper를 오른쪽은 lower를 현재 값으로 좁혀 확인했다 |
 | 2026-12-04 | 198 | House Robber | Medium | Python | 5 min | `AC` | `DP` | i번째까지의 최댓값을 dp[i] = max(dp[i-2] + nums[i], dp[i-1]) 로 채웠다 |
 | 2026-12-05 | 268 | Missing Number | Easy | Python | 5 min | `AC` | `Array` `Math` | 0부터 n까지의 합 공식에서 nums 의 합을 빼 빠진 수를 구했다 |
+| 2026-12-06 | 226 | Invert Binary Tree | Easy | Python | 5 min | `AC` | `Tree` `BFS` | 큐로 레벨 순회하며 노드마다 left/right를 맞바꿔 트리를 뒤집었다 |
 
 
 
