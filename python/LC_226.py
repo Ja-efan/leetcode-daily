@@ -5,16 +5,21 @@ Difficulty: Easy
 Topics: Tree,BFS/DFS
 
 Approach:
-- 큐로 루트부터 레벨 순서로 순회하며 각 노드의 left/right를 맞바꾸고, 자식을 큐에 추가한다.
+- Solution (BFS): 큐로 루트부터 레벨 순서로 순회하며 각 노드의 left/right를 맞바꾸고, 자식을 큐에 추가한다.
+- SolutionStack (DFS): 큐 대신 스택(list)을 쓰고 pop()으로 꺼내 같은 방식으로 맞바꾼다.
+- SolutionRecursion (DFS): 좌우 서브트리를 각각 재귀로 뒤집은 결과를 서로 반대편 자식으로 붙인다.
 
-Time / Space: O(n) / O(w)  (w = 트리의 최대 너비)
+Time / Space:
+- Solution: O(n) / O(w)  (w = 트리의 최대 너비)
+- SolutionStack: O(n) / O(h)  (h = 트리 높이)
+- SolutionRecursion: O(n) / O(h)  (재귀 호출 스택)
 
 Edge cases:
 - root가 None인 빈 트리
 - 자식이 없는 리프 노드
 
 Takeaways:
-- BFS로 노드마다 left/right를 맞바꿔 트리를 뒤집었다.
+- BFS로 노드마다 left/right를 맞바꿔 트리를 뒤집었고, 자료구조를 스택으로 바꾸거나 재귀로 풀어도 같은 결과가 나왔다.
 
 Revisit? N
 """
@@ -80,6 +85,43 @@ class Solution:
                 que.append(node.left)
             
         return root
+    
+class SolutionStack: 
+    def invertTree(self, root: TreeNode | None) -> TreeNode | None: 
+        if root is None: 
+            return root 
+        
+        stack = [root]
+        
+        while stack: 
+            node = stack.pop() 
+            if node.right is None and node.left is None: 
+                continue 
+            node.right, node.left = node.left, node.right 
+            
+            if node.right is not None:
+                stack.append(node.right)
+                
+            if node.left is not None: 
+                stack.append(node.left)
+                
+        return root
+    
+    
+class SolutionRecursion: 
+    def invertTree(self, root: TreeNode | None) -> TreeNode | None: 
+        if root is None: 
+            return root 
+        
+        def swap(node): 
+            if node is None: 
+                return node
+            if node.right is None and node.left is None: 
+                return node
+            node.right, node.left = swap(node.left), swap(node.right)
+            return node 
+        
+        return swap(root)
 
 if __name__ == "__main__":
     cases = [([4,2,7,1,3,6,9], [4,7,2,9,6,3,1]), ([2,1,3], [2,3,1]), ([], [])]
