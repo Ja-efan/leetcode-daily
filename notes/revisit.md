@@ -15,3 +15,4 @@
 | 347 | Top K Frequent Elements | Medium | 주제는 Heap인데 sort로 풀어 O(n log n). heapq(O(n log k)) 또는 버킷 정렬(O(n))로 다시 풀기 | 2026-12-11 |  |  |
 | 739 | Daily Temperatures | Medium | 처음 풀이가 O(n^2)로 TLE, 스택 접근은 힌트를 받아 도달. 부등호 방향과 새 원소 push 누락 실수. 힌트 없이 대기 목록 개념을 떠올리고 같은 온도 처리를 맞추는지 확인 | 2026-12-06 |  |  |
 | 98 | Validate Binary Search Tree | Medium | 30분 소요. 범위를 좁혀 내려가는 방식을 혼자 다시 재현하는지 확인 | 2026-12-07 |  |  |
+| 208 | Implement Trie (Prefix Tree) | Medium | 30분 소요, 도움을 받아 풀었음. 혼자서 처음부터 다시 구현되는지 확인 | 2026-12-11 |  |  |
