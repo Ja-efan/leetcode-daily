@@ -8,8 +8,8 @@
 ## Stats
 - Start date: 2026-01-12
 - Restart date: 2026-11-01 (2026-02-02 이후 공백 후 재시작)
-- Current streak: 30
-- Total solved: 54 (E:31 / M:23 / H:0)
+- Current streak: 31
+- Total solved: 55 (E:31 / M:24 / H:0)
 
 ---
 
@@ -93,6 +93,7 @@
 | 2026-12-06 | 226 | Invert Binary Tree | Easy | Python | 5 min | `AC` | `Tree` `BFS` | 큐로 레벨 순회하며 노드마다 left/right를 맞바꿔 트리를 뒤집었다 |
 | 2026-12-07 | 994 | Rotting Oranges | Medium | Python | 20 min | `AC` | `BFS` `Matrix` | 썩은 오렌지 전부를 시작점으로 두 스택을 번갈아 쓰며 BFS하고, 레벨마다 분을 올려 신선한 오렌지 수가 0인지로 -1을 판단했다 |
 | 2026-12-08 | 208 | Implement Trie (Prefix Tree) | Medium | Python | 30 min | `AC` | `Trie` `Design` | 노드마다 children dict와 is_end를 두고 글자를 따라 내려가는 Trie로 구현했다 |
+| 2026-12-09 | 875 | Koko Eating Bananas | Medium | Python | 30 min | `AC` | `Binary Search` `Array` | 속도 k를 1 ~ max(piles)에서 이분 탐색하며 다 먹을 수 있으면 high를 줄이고 아니면 low를 올렸다 |
 
 
 
