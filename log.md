@@ -8,8 +8,8 @@
 ## Stats
 - Start date: 2026-01-12
 - Restart date: 2026-11-01 (2026-02-02 이후 공백 후 재시작)
-- Current streak: 32
-- Total solved: 56 (E:31 / M:25 / H:0)
+- Current streak: 33
+- Total solved: 57 (E:31 / M:26 / H:0)
 
 ---
 
@@ -95,6 +95,7 @@
 | 2026-12-08 | 208 | Implement Trie (Prefix Tree) | Medium | Python | 30 min | `AC` | `Trie` `Design` | 노드마다 children dict와 is_end를 두고 글자를 따라 내려가는 Trie로 구현했다 |
 | 2026-12-09 | 875 | Koko Eating Bananas | Medium | Python | 30 min | `AC` | `Binary Search` `Array` | 속도 k를 1 ~ max(piles)에서 이분 탐색하며 다 먹을 수 있으면 high를 줄이고 아니면 low를 올렸다 |
 | 2026-12-10 | 139 | Word Break | Medium | Python | 15 min | `AC` | `DP` `String` | dp[i]를 s[:i]가 분할 가능한지로 두고, 앞부분 dp[j]가 True이고 s[j:i]가 사전에 있으면 True로 채웠다 |
+| 2026-12-11 | 133 | Clone Graph | Medium | Python | 15 min | `AC` | `BFS/DFS` `Graph` | 원본->복사본 dict를 방문 체크로 쓰는 BFS로 노드를 복사하고 이웃 연결을 채웠다 |
 
 
 
