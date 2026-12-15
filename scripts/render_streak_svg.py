@@ -43,7 +43,7 @@ for i, c in enumerate(("#FF5F57", "#FEBC2E", "#28C840")):
     b.append(f'<circle cx="{40+i*30}" cy="30" r="9" fill="{c}"/>')
 b.append(t(W / 2, 37, "leetcode-daily — streak", 20, MUTED, 500, "middle"))
 L = 64
-b.append(t(L, 118, "$", 24, ORANGE, 700) + t(L + 36, 118, f"git log --grep=^solved --since={data['window_start']}", 24, FG, 500))
+b.append(t(L, 118, "$", 24, ORANGE, 700) + t(L + 36, 118, f"git log -E --grep='^(solved|revisit):' --since={data['window_start']}", 24, FG, 500))
 b.append(t(L, 190, "streak", 24, MUTED, 500) + t(L + 140, 190, f"{cur} days", 24, ORANGE, 800))
 sw, gap, sx, sy = 24, 6, L + 140, 218
 for i, d in enumerate(days):

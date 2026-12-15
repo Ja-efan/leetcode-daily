@@ -6,4 +6,4 @@
 
 - 진행 기록: [`log.md`](log.md)
 - 노트: [`notes/patterns.md`](notes/patterns.md) · [`notes/revisit.md`](notes/revisit.md) · [`notes/rules.md`](notes/rules.md)
-- 커밋 규칙: `<state>: LC-<id> <title> [Easy|Medium|Hard]` (스트릭은 `solved:` 커밋 기준)
+- 커밋 규칙: `<state>: LC-<id> <title> [Easy|Medium|Hard]` (스트릭은 `solved:`, `revisit:` 커밋 기준)
