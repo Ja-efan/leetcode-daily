@@ -6,7 +6,7 @@
 | 636 | Exclusive Time of Functions | Medium | 30분 소요, end 시점에 stack top 시작 시간 갱신을 놓침 | 2026-12-28 |  |  |
 | 1 | Two Sum | Easy | 이중 for문 O(N^2) 풀이만 있음. HashMap 한 번 순회 O(N) 풀이로 다시 | 2026-11-09 | 해시맵 풀이 (2회 순회), 30분, AC | 한 번 순회 풀이(찾고 나서 넣기)를 다음에 시도 |
 | 448 | Find All Numbers Disappeared in an Array | Easy | 파일에 `Revisit? Y/N`로 미정. 현재 set 사용 O(N) 공간, 추가 공간 O(1) 풀이 시도 여부 결정 | 미정 | | |
-| 15 | 3Sum | Medium | set 없이 left/right 중복 건너뛰기 방식으로 다시 풀기 | 2026-12-15 |  |  |
+| 15 | 3Sum | Medium | set 없이 left/right 중복 건너뛰기 방식으로 다시 풀기 | 2026-12-15 | set 없이 left/right 건너뛰기 풀이 (SolutionRevisit), 30분, AC | 건너뛰기 뒤 무조건 한 칸 이동을 빠뜨려 무한루프가 났고, 힌트와 수도코드를 보고 완성 |
 | 206 | Reverse Linked List | Easy | 코드 작성이 막혀 접근 설명을 듣고 풀었음. 혼자서 다시 풀기 | 2026-12-20 |  |  |
 | 78 | Subsets | Medium | combinations로 풀어 열거 로직(선택 후 되돌리기)을 직접 구현하지 않음. 반환에 튜플이 섞인 채 통과 | 2026-12-21 |  |  |
 | 136 | Single Number | Easy | 30분 소요(제한 20분). 처음 풀이(Counter)가 추가 공간 O(1) 조건을 못 지켰고, XOR 풀이는 힌트를 받고 도달 | 2026-12-19 |  |  |

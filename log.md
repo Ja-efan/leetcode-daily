@@ -8,7 +8,7 @@
 ## Stats
 - Start date: 2026-01-12
 - Restart date: 2026-11-01 (2026-02-02 이후 공백 후 재시작)
-- Current streak: 1
+- Current streak: 2
 - Total solved: 59 (E:33 / M:26 / H:0)
 
 ---
@@ -98,6 +98,7 @@
 | 2026-12-11 | 133 | Clone Graph | Medium | Python | 15 min | `AC` | `BFS/DFS` `Graph` | 원본->복사본 dict를 방문 체크로 쓰는 BFS로 노드를 복사하고 이웃 연결을 채웠다 |
 | 2026-12-14 | 66 | Plus One | Easy | Python | 15 min | `AC` | `Array` `Math` | 뒤에서부터 자리 넘김을 처리하고, 맨 앞까지 넘기면 insert(0, 1)로 한 자리를 추가했다 |
 | 2026-12-14 | 169 | Majority Element | Easy | Python | 18 min | `AC` | `Array` `HashMap` | 과반 원소는 서로 다른 값끼리 짝지어 지워도 남는다는 점을 이용해 후보값과 개수만으로 풀었다 |
+| 2026-12-15 | 15 | 3Sum (복습) | Medium | Python | 30 min | `AC` | `Two Pointers` `Sorting` | 복습: 정답을 찾은 뒤 left, right의 같은 값을 건너뛰어 set 없이 중복을 막았다 |
 
 
 

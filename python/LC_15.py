@@ -5,20 +5,22 @@ Difficulty: Medium
 Topics: Two Pointers, Sorting, Array
 
 Approach:
-- 정렬 후 인덱스 i 를 고정하고, 나머지 둘은 양 끝 두 포인터로 탐색 (target = -nums[i])
-- 합 > target 이면 right 를 줄이고, 합 < target 이면 left 를 올린다.
-- 결과는 set 에 튜플로 저장해 중복을 제거하고, 고정 값이 이전 값과 같으면 건너뛴다.
+- (공통) 정렬 후 인덱스 i 를 고정하고, 나머지 둘은 양 끝 두 포인터로 탐색. 고정 값이 이전 값과 같으면 건너뛴다.
+- Solution: 결과를 set 에 튜플로 저장해 중복을 제거한다.
+- SolutionRevisit: 정답을 찾은 뒤 left, right 의 다음 값이 둘 다 같으면 건너뛰어 set 없이 중복을 막는다.
 
-Time / Space: O(N^2) / O(R)  (R: 결과 개수)
+Time / Space:
+- Solution: O(N^2) / O(R)  (R: 결과 개수)
+- SolutionRevisit: O(N^2) / O(1)  (결과와 정렬 공간 제외)
 
 Edge cases:
 - 모두 0 인 경우
 - 중복 값이 많은 경우
 
 Takeaways:
-- 정렬 후 한 값을 고정하고 두 포인터로 탐색하면 O(N^2)
+- 정렬 후 한 값을 고정하고 두 포인터로 탐색하며, 같은 값은 건너뛰어 중복을 막았다
 
-Revisit? Y
+Revisit? N
 """
 
 from itertools import combinations
@@ -68,6 +70,33 @@ class Solution:
         return list(results)
 
 
+class SolutionRevisit: 
+    def threeSum(self, nums: List[int]) -> List[List[int]]: 
+        
+        nums.sort()
+        n = len(nums)
+        results = list() 
+        for i in range(n-2):
+            if i > 0 and nums[i] == nums[i-1]: 
+                continue
+            left = i + 1 
+            right = n-1
+            while left < right:
+                s = nums[i] + nums[left] + nums[right]
+                if s == 0: 
+                    results.append([nums[i], nums[left], nums[right]])
+                    while left < right and nums[left] == nums[left+1] and nums[right] == nums[right-1]:
+                        left += 1
+                        right -= 1
+                    left += 1
+                    right -= 1
+                elif s < 0: 
+                    # while left < right and nums[left] == nums[left+1]:
+                        left += 1
+                else:  # s > 0 
+                    # while left < right and nums[right] == nums[right-1]:
+                        right -= 1
+        return results
 
 def brute(nums: List[int]) -> List[List[int]]:
     # 정답 비교용 (O(N^3), 제출용 아님)
@@ -82,7 +111,8 @@ def normalize(result: List[List[int]]) -> List[List[int]]:
 if __name__ == "__main__":
     import random
 
-    sol = Solution()
+    # sol = Solution()
+    sol = SolutionRevisit()
     cases = [
         ([-1, 0, 1, 2, -1, -4], [[-1, -1, 2], [-1, 0, 1]]),
         ([0, 1, 1], []),
