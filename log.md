@@ -8,8 +8,8 @@
 ## Stats
 - Start date: 2026-01-12
 - Restart date: 2026-11-01 (2026-02-02 이후 공백 후 재시작)
-- Current streak: 2
-- Total solved: 60 (E:34 / M:26 / H:0)
+- Current streak: 3
+- Total solved: 61 (E:34 / M:27 / H:0)
 
 ---
 
@@ -100,6 +100,7 @@
 | 2026-12-14 | 169 | Majority Element | Easy | Python | 18 min | `AC` | `Array` `HashMap` | 과반 원소는 서로 다른 값끼리 짝지어 지워도 남는다는 점을 이용해 후보값과 개수만으로 풀었다 |
 | 2026-12-15 | 15 | 3Sum (복습) | Medium | Python | 30 min | `AC` | `Two Pointers` `Sorting` | 복습: 정답을 찾은 뒤 left, right의 같은 값을 건너뛰어 set 없이 중복을 막았다 |
 | 2026-12-15 | 703 | Kth Largest Element in a Stream | Easy | Python | 20 min | `AC` | `Heap` `Design` | 상위 k개만 담은 최소 힙을 유지하고, 새 값을 넣은 뒤 크기가 k를 넘으면 최솟값을 빼서 루트를 답으로 반환했다 |
+| 2026-12-16 | 46 | Permutations | Medium | Python | 20 min | `AC` | `Backtracking` | 지금까지 만든 순열과 남은 숫자 리스트를 매번 새로 만들어 넘기는 재귀로, 길이가 nums와 같아지면 결과에 추가했다 |
 
 
 
