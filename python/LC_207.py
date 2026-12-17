@@ -6,6 +6,7 @@ Topics: BFS/DFS
 
 Approach:
 - 그래프를 선수과목 -> 후속과목 방향으로 저장하고, 과목마다 남은 선수과목 수를 센다. 0인 과목부터 꺼내 들으면서 후속과목의 수를 줄이고, 0이 되면 목록에 넣는다. 들은 과목 수가 전체와 같으면 True.
+- (복습, SolutionRevisit) 같은 방식으로 다시 구현했다.
 
 Time / Space: O(V + E) / O(V + E)
 
@@ -16,7 +17,7 @@ Edge cases:
 Takeaways:
 - 선수과목 수가 0인 과목부터 들으며 후속과목의 수를 줄이고, 들은 과목 수를 전체와 비교했다
 
-Revisit? Y
+Revisit? N
 """
 from typing import *
 
@@ -60,7 +61,37 @@ class Solution:
             
                 
         
-        
+
+class SolutionRevisit: 
+    def canFinish(self, numCourses: int, prerequisites: List[List[int]]) -> bool: 
+
+        # [a, b] <- a 과목을 수강하기 위해서는 b 과목을 우선 수강해야함 
+        # a -> b -> a 식의 사이클이 생기면 안됨 
+
+        # 수강한 과목의 수와 numCourses의 개수가 동일하면 True 
+
+        # graph는 dict로 구성 (k:v = pre_class: List[course])
+        from collections import defaultdict 
+        course_graph = defaultdict(list)
+        # n = len(numCourses)
+
+        finished = 0 
+
+        num_pre = [0 for _ in range(numCourses)]  # num_pre[i]: 과목 i를 수강하기 위해 필요한 선수과목 수 
+        for pre, course in prerequisites:
+            course_graph[pre].append(course)
+            num_pre[course] += 1
+
+        courses = [i for i in range(numCourses) if num_pre[i] == 0]
+
+        while courses: 
+            course = courses.pop() 
+            finished += 1 
+            for next_course in course_graph[course]: 
+                num_pre[next_course] -= 1 
+                if num_pre[next_course] == 0: 
+                    courses.append(next_course)
+        return True if finished == numCourses else False
         
 
 
@@ -70,5 +101,6 @@ if __name__ == "__main__":
         ((2, [[1, 0], [0, 1]]), False),
     ]
     for args, exp in cases:
-        got = Solution().canFinish(*args)
+        # got = Solution().canFinish(*args)
+        got = SolutionRevisit().canFinish(*args)
         print("OK " if got == exp else "FAIL", args, got, exp)

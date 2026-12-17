@@ -11,7 +11,7 @@
 | 78 | Subsets | Medium | combinations로 풀어 열거 로직(선택 후 되돌리기)을 직접 구현하지 않음. 반환에 튜플이 섞인 채 통과 | 2026-12-21 |  |  |
 | 136 | Single Number | Easy | 30분 소요(제한 20분). 처음 풀이(Counter)가 추가 공간 O(1) 조건을 못 지켰고, XOR 풀이는 힌트를 받고 도달 | 2026-12-19 |  |  |
 | 543 | Diameter of Binary Tree | Easy | 20분 소요(제한 20분), 개념 정리에 시간을 씀. 높이 반환 + left+right 갱신 패턴을 도움 없이 재현되는지 확인 | 2026-12-26 |  |  |
-| 207 | Course Schedule | Medium | 그래프 방향을 반대로 저장해 막혔고 힌트를 받아 도달. 복잡도를 O(n^2)/O(n)으로 잘못 분석(실제 O(V+E)/O(V+E)). 혼자 처음부터 재현되는지 확인 | 2026-12-17 |  |  |
+| 207 | Course Schedule | Medium | 그래프 방향을 반대로 저장해 막혔고 힌트를 받아 도달. 복잡도를 O(n^2)/O(n)으로 잘못 분석(실제 O(V+E)/O(V+E)). 혼자 처음부터 재현되는지 확인 | 2026-12-17 | 힌트 없이 같은 방식으로 재현 (SolutionRevisit), 15분, AC. 복잡도 O(V+E)/O(V+E) 맞게 분석 | [a, b]를 pre, course로 풀어 그래프 방향은 이번에도 반대. 사이클 판별이라 통과했으며, 순서를 반환하는 210에서 확인 |
 | 347 | Top K Frequent Elements | Medium | 주제는 Heap인데 sort로 풀어 O(n log n). heapq(O(n log k)) 또는 버킷 정렬(O(n))로 다시 풀기 | 2026-12-25 |  |  |
 | 739 | Daily Temperatures | Medium | 처음 풀이가 O(n^2)로 TLE, 스택 접근은 힌트를 받아 도달. 부등호 방향과 새 원소 push 누락 실수. 힌트 없이 대기 목록 개념을 떠올리고 같은 온도 처리를 맞추는지 확인 | 2026-12-30 |  |  |
 | 98 | Validate Binary Search Tree | Medium | 30분 소요. 범위를 좁혀 내려가는 방식을 혼자 다시 재현하는지 확인 | 2026-12-23 |  |  |
