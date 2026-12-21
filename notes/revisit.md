@@ -8,7 +8,7 @@
 | 448 | Find All Numbers Disappeared in an Array | Easy | 파일에 `Revisit? Y/N`로 미정. 현재 set 사용 O(N) 공간, 추가 공간 O(1) 풀이 시도 여부 결정 | 미정 | | |
 | 15 | 3Sum | Medium | set 없이 left/right 중복 건너뛰기 방식으로 다시 풀기 | 2026-12-15 | set 없이 left/right 건너뛰기 풀이 (SolutionRevisit), 30분, AC | 건너뛰기 뒤 무조건 한 칸 이동을 빠뜨려 무한루프가 났고, 힌트와 수도코드를 보고 완성 |
 | 206 | Reverse Linked List | Easy | 코드 작성이 막혀 접근 설명을 듣고 풀었음. 혼자서 다시 풀기 | 2026-12-20 |  |  |
-| 78 | Subsets | Medium | combinations로 풀어 열거 로직(선택 후 되돌리기)을 직접 구현하지 않음. 반환에 튜플이 섞인 채 통과 | 2026-12-21 |  |  |
+| 78 | Subsets | Medium | combinations로 풀어 열거 로직(선택 후 되돌리기)을 직접 구현하지 않음. 반환에 튜플이 섞인 채 통과 | 미정 | 2026-12-21: 넣는다/안 넣는다 재귀로 풀이 (SolutionRevisit), 15분, AC | 매 호출마다 기록해 중복이 생겼고, 기록 시점은 힌트를 받아 도달. 시간 복잡도를 O(n * n!)로 잘못 분석(실제 O(n * 2^n)). 힌트 없이 기록 시점을 찾고 append/pop과 복사로 구현하는지 확인 |
 | 136 | Single Number | Easy | 30분 소요(제한 20분). 처음 풀이(Counter)가 추가 공간 O(1) 조건을 못 지켰고, XOR 풀이는 힌트를 받고 도달 | 2026-12-19 |  |  |
 | 543 | Diameter of Binary Tree | Easy | 20분 소요(제한 20분), 개념 정리에 시간을 씀. 높이 반환 + left+right 갱신 패턴을 도움 없이 재현되는지 확인 | 2026-12-26 |  |  |
 | 207 | Course Schedule | Medium | 그래프 방향을 반대로 저장해 막혔고 힌트를 받아 도달. 복잡도를 O(n^2)/O(n)으로 잘못 분석(실제 O(V+E)/O(V+E)). 혼자 처음부터 재현되는지 확인 | 2026-12-17 | 힌트 없이 같은 방식으로 재현 (SolutionRevisit), 15분, AC. 복잡도 O(V+E)/O(V+E) 맞게 분석 | [a, b]를 pre, course로 풀어 그래프 방향은 이번에도 반대. 사이클 판별이라 통과했으며, 순서를 반환하는 210에서 확인 |
