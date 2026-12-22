@@ -8,8 +8,8 @@
 ## Stats
 - Start date: 2026-01-12
 - Restart date: 2026-11-01 (2026-02-02 이후 공백 후 재시작)
-- Current streak: 1
-- Total solved: 61 (E:34 / M:27 / H:0)
+- Current streak: 2
+- Total solved: 62 (E:34 / M:28 / H:0)
 
 ---
 
@@ -103,6 +103,7 @@
 | 2026-12-16 | 46 | Permutations | Medium | Python | 20 min | `AC` | `Backtracking` | 지금까지 만든 순열과 남은 숫자 리스트를 매번 새로 만들어 넘기는 재귀로, 길이가 nums와 같아지면 결과에 추가했다 |
 | 2026-12-17 | 207 | Course Schedule (복습) | Medium | Python | 15 min | `AC` | `Graph` `BFS/DFS` | 복습: 선수과목 수가 0인 과목부터 들으며 다음 과목의 수를 줄이고, 들은 과목 수를 전체와 비교했다 |
 | 2026-12-21 | 78 | Subsets (복습) | Medium | Python | 15 min | `AC` | `Backtracking` | 복습: 원소마다 넣는다/안 넣는다로 갈라 재귀하고, 모든 원소를 정한 시점에만 결과에 추가했다 |
+| 2026-12-22 | 210 | Course Schedule II | Medium | Python | 20 min | `AC` | `Graph` `Topological Sort` | 선수 과목 수가 0인 과목부터 꺼내 순서에 넣고, 다음 과목의 수를 줄이며, 넣은 과목 수가 전체와 같을 때만 순서를 반환했다 |
 
 
 
