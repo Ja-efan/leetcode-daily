@@ -7,6 +7,7 @@ Topics: Tree,BFS/DFS
 Approach:
 - 재귀(DFS)로 내려가며 노드 값이 허용 범위 (lower, upper) 안에 있는지 확인
 - 왼쪽 자식은 upper를, 오른쪽 자식은 lower를 현재 노드 값으로 갱신
+- (복습, SolutionRevisit) 같은 방식으로 다시 구현
 
 Time / Space: O(n) / O(h) (h: 트리 높이, 최악 O(n))
 
@@ -18,7 +19,7 @@ Edge cases:
 Takeaways:
 - 노드마다 허용 범위 (lower, upper) 를 넘겨주며, 왼쪽은 upper를 오른쪽은 lower를 현재 값으로 좁혀 확인했다
 
-Revisit? Y
+Revisit? N
 """
 
 from typing import *
@@ -66,6 +67,23 @@ class Solution:
 
 
         return check(root, n_inf, inf)
+
+
+class SolutionRevisit: 
+    def isValidBST(self, root: Optional[TreeNode]) -> bool: 
+
+        def check_subtree(node, lower, upper):
+            if node is None: return True 
+            if not (lower < node.val < upper): return False  
+            
+
+            left_ok = check_subtree(node.left, lower=lower, upper=node.val)
+            right_ok = check_subtree(node.right, lower=node.val, upper=upper) 
+            
+            return True if right_ok and left_ok else False 
+
+        return check_subtree(root, lower=-float("inf"), upper=float("inf"))
+
     
 if __name__ == "__main__":
     cases = [
@@ -73,5 +91,6 @@ if __name__ == "__main__":
         ((build([5, 1, 4, None, None, 3, 6]),), False),
     ]
     for args, expected in cases:
-        got = Solution().isValidBST(*args)
+        # got = Solution().isValidBST(*args)
+        got = SolutionRevisit().isValidBST(*args)
         print("OK " if got == expected else "FAIL", args, got, expected)
