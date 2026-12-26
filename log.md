@@ -8,7 +8,7 @@
 ## Stats
 - Start date: 2026-01-12
 - Restart date: 2026-11-01 (2026-02-02 이후 공백 후 재시작)
-- Current streak: 4
+- Current streak: 1
 - Total solved: 63 (E:34 / M:29 / H:0)
 
 ---
@@ -106,6 +106,7 @@
 | 2026-12-22 | 210 | Course Schedule II | Medium | Python | 20 min | `AC` | `Graph` `Topological Sort` | 선수 과목 수가 0인 과목부터 꺼내 순서에 넣고, 다음 과목의 수를 줄이며, 넣은 과목 수가 전체와 같을 때만 순서를 반환했다 |
 | 2026-12-23 | 98 | Validate Binary Search Tree (복습) | Medium | Python | 10 min | `AC` | `Tree` `DFS` | 복습: 노드마다 허용 범위 (lower, upper) 를 넘겨주며, 왼쪽은 upper를 오른쪽은 lower를 현재 값으로 좁혀 확인했다 |
 | 2026-12-24 | 215 | Kth Largest Element in an Array | Medium | Python | 40 min | `AC` | `Heap` `Quickselect` | 기준값보다 큰 값, 같은 값, 작은 값으로 나눈 뒤 k번째가 속한 쪽만 남겨 반복했다 |
+| 2026-12-26 | 543 | Diameter of Binary Tree (복습) | Easy | Python | 15 min | `AC` | `Tree` `DFS` | 복습: 높이를 반환하며 노드마다 left + right 로 지름을 갱신했다 |
 
 
 

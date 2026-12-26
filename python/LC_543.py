@@ -16,7 +16,7 @@ Edge cases:
 Takeaways:
 - 높이를 반환하며 노드마다 left + right 로 지름을 갱신했다.
 
-Revisit? Y
+Revisit? N
 """
 from typing import *
 from collections import deque
@@ -72,8 +72,30 @@ class Solution:
         self.get_height(root)
         return self.height
         
-            
 
+class SolutionRevisit: 
+
+    def __init__(self): 
+        self.diameter = 0 
+
+    def get_node_height(self, node: Optional[TreeNode]) -> int: 
+        # base case - a leaf node 
+        if node is None: 
+            return 0
+        
+        left_height = self.get_node_height(node.left)
+        right_height = self.get_node_height(node.right)
+
+        # BinaryTree의 diameter 갱신 
+        if left_height + right_height > self.diameter:
+            self.diameter = left_height + right_height
+
+        # 현재 node의 height 반환
+        return 1 + max(left_height, right_height)
+    
+    def diameterOfBinaryTree(self, root: Optional[TreeNode]) -> int: 
+        self.get_node_height(root)
+        return self.diameter
 
 if __name__ == "__main__":
     cases = [
@@ -81,5 +103,6 @@ if __name__ == "__main__":
         (([1, 2],), 1),
     ]
     for args, expected in cases:
-        got = Solution().diameterOfBinaryTree(build(*args))
+        # got = Solution().diameterOfBinaryTree(build(*args))
+        got = SolutionRevisit().diameterOfBinaryTree(build(*args))
         print("OK " if got == expected else "FAIL ", args, got, expected)
