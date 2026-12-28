@@ -8,8 +8,8 @@
 ## Stats
 - Start date: 2026-01-12
 - Restart date: 2026-11-01 (2026-02-02 이후 공백 후 재시작)
-- Current streak: 2
-- Total solved: 64 (E:35 / M:29 / H:0)
+- Current streak: 3
+- Total solved: 65 (E:35 / M:30 / H:0)
 
 ---
 
@@ -108,6 +108,7 @@
 | 2026-12-24 | 215 | Kth Largest Element in an Array | Medium | Python | 40 min | `AC` | `Heap` `Quickselect` | 기준값보다 큰 값, 같은 값, 작은 값으로 나눈 뒤 k번째가 속한 쪽만 남겨 반복했다 |
 | 2026-12-26 | 543 | Diameter of Binary Tree (복습) | Easy | Python | 15 min | `AC` | `Tree` `DFS` | 복습: 높이를 반환하며 노드마다 left + right 로 지름을 갱신했다 |
 | 2026-12-27 | 283 | Move Zeroes | Easy | Python | 15 min | `AC` | `Two Pointers` `Array` | 앞에 나온 0의 개수만큼 0이 아닌 값을 당기고 남은 뒤쪽을 0으로 채웠다 |
+| 2026-12-28 | 213 | House Robber II | Medium | Python | 20 min | `AC` | `DP` | 첫 집을 뺀 경우와 마지막 집을 뺀 경우로 나눠 각각 DP로 구하고 큰 값을 골랐다 |
 
 
 
