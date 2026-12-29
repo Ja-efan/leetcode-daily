@@ -16,7 +16,7 @@ Edge cases:
 Takeaways:
 - 노드마다 children dict와 is_end를 두고 글자를 따라 내려가는 Trie로 구현했다.
 
-Revisit? Y
+Revisit? N
 """
 
 from typing import *
@@ -56,6 +56,42 @@ class Trie:
         return True
 
 
+class TrieRevisit: 
+    class Node: 
+        def __init__(self): 
+            self.children = dict() 
+            self.is_end = False 
+
+    def __init__(self): 
+        self.root = Trie.Node() 
+
+    def insert(self, word: str) -> None: 
+        cur = self.root 
+        for ch in word: 
+            if ch not in cur.children: 
+                cur.children[ch] = Trie.Node() 
+            cur= cur.children[ch]
+        cur.is_end = True 
+
+    def search(self, word: str) -> bool: 
+        cur = self.root 
+        for ch in word: 
+            if ch not in cur.children: 
+                return False 
+            cur = cur.children[ch]
+        return cur.is_end
+
+    
+    def startsWith(self, prefix: str) -> bool: 
+        cur = self.root 
+        for ch in prefix:
+            if ch not in cur.children:
+                return False 
+            cur = cur.children[ch]
+        return True
+
+
+
 if __name__ == "__main__":
     ops = ["Trie", "insert", "search", "search", "startsWith", "insert", "search"]
     params = [[], ["apple"], ["apple"], ["app"], ["app"], ["app"], ["app"]]
@@ -63,7 +99,8 @@ if __name__ == "__main__":
     obj = None
     for i, (op, pa) in enumerate(zip(ops, params)):
         if op == "Trie":
-            obj = Trie()
+            # obj = Trie()
+            obj = TrieRevisit()
             got = None
         else:
             got = getattr(obj, op)(*pa)

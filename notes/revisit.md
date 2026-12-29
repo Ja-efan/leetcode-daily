@@ -15,7 +15,7 @@
 | 347 | Top K Frequent Elements | Medium | 주제는 Heap인데 sort로 풀어 O(n log n). heapq(O(n log k)) 또는 버킷 정렬(O(n))로 다시 풀기 | 2026-12-25 |  |  |
 | 739 | Daily Temperatures | Medium | 처음 풀이가 O(n^2)로 TLE, 스택 접근은 힌트를 받아 도달. 부등호 방향과 새 원소 push 누락 실수. 힌트 없이 대기 목록 개념을 떠올리고 같은 온도 처리를 맞추는지 확인 | 2026-12-30 |  |  |
 | 98 | Validate Binary Search Tree | Medium | 30분 소요. 범위를 좁혀 내려가는 방식을 혼자 다시 재현하는지 확인 | 2026-12-23 | 같은 방식으로 재현 (SolutionRevisit), 10분, AC | 재귀 호출에서 node 대신 root의 자식을 넘겨 틀렸고, 틀린 줄을 짚어준 뒤 수정 |
-| 208 | Implement Trie (Prefix Tree) | Medium | 30분 소요, 도움을 받아 풀었음. 혼자서 처음부터 다시 구현되는지 확인 | 2026-12-29 |  |  |
+| 208 | Implement Trie (Prefix Tree) | Medium | 30분 소요, 도움을 받아 풀었음. 혼자서 처음부터 다시 구현되는지 확인 | 2026-12-29 | 같은 방식으로 재현 (TrieRevisit), 20분, AC |  |
 | 875 | Koko Eating Bananas | Medium | 30분 소요(제한 40분). 답(속도)의 범위를 이분 탐색하는 방식을 혼자 다시 떠올리고 경계(low < high, high = mid)를 맞추는지 확인 | 2026-12-31 |  |  |
 | 139 | Word Break | Medium | 15분 소요(제한 40분), AC. DP 유형을 한 번 더 익히기 위해 본인 희망으로 등록. dp 정의와 점화식을 혼자 다시 세우는지, 안쪽 j 범위를 단어 길이로 줄일 수 있는지 확인 | 2027-01-01 |  |  |
 | 133 | Clone Graph | Medium | 15분 소요(제한 40분), AC. 그래프 BFS 유형을 한 번 더 익히기 위해 본인 희망으로 등록. 원본->복사본 매핑으로 방문 체크와 이웃 연결을 혼자 다시 세우는지, DFS(재귀)로도 풀 수 있는지 확인 | 2027-01-02 |  |  |

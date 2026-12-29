@@ -8,7 +8,7 @@
 ## Stats
 - Start date: 2026-01-12
 - Restart date: 2026-11-01 (2026-02-02 이후 공백 후 재시작)
-- Current streak: 3
+- Current streak: 4
 - Total solved: 65 (E:35 / M:30 / H:0)
 
 ---
@@ -109,6 +109,7 @@
 | 2026-12-26 | 543 | Diameter of Binary Tree (복습) | Easy | Python | 15 min | `AC` | `Tree` `DFS` | 복습: 높이를 반환하며 노드마다 left + right 로 지름을 갱신했다 |
 | 2026-12-27 | 283 | Move Zeroes | Easy | Python | 15 min | `AC` | `Two Pointers` `Array` | 앞에 나온 0의 개수만큼 0이 아닌 값을 당기고 남은 뒤쪽을 0으로 채웠다 |
 | 2026-12-28 | 213 | House Robber II | Medium | Python | 20 min | `AC` | `DP` | 첫 집을 뺀 경우와 마지막 집을 뺀 경우로 나눠 각각 DP로 구하고 큰 값을 골랐다 |
+| 2026-12-29 | 208 | Implement Trie (Prefix Tree) (복습) | Medium | Python | 20 min | `AC` | `Trie` `Design` | 복습: 노드마다 children dict와 is_end를 두고 글자를 따라 내려가는 Trie로 구현했다 |
 
 
 
