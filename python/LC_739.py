@@ -18,7 +18,7 @@ Edge cases:
 Takeaways:
 - 아직 답을 못 찾은 날짜를 (인덱스, 온도)로 스택에 쌓고, 더 따뜻한 날이 오면 pop하며 일수를 기록했다.
 
-Revisit? Y
+Revisit? N
 """
 
 from typing import *
@@ -73,7 +73,30 @@ class Solution:
             stack.append(next)
         return results
              
-            
+class SolutionRevisit: 
+    def dailyTemperatures(self, temperatures: list[int]) -> list[int]: 
+        from collections import deque 
+
+        n = len(temperatures)
+        q = deque([(i, temperatures[i]) for i in range(n)])
+        warm_temps = [q.popleft()]  # stack 
+        results = [0 for _ in range(n)]
+
+        while q: 
+            next = q.popleft() 
+            next_index = next[0]
+            next_temp = next[1]
+
+            # 마지막 온도보다 다음 온도가 더 높을 동안 
+            while warm_temps and warm_temps[-1][1] < next_temp:
+                prev = warm_temps.pop() 
+                prev_index = prev[0]
+                results[prev_index] = next_index - prev_index 
+            warm_temps.append(next) # 다음 온도를 stack에 추가 
+
+        return results
+
+
         
         
 
@@ -85,5 +108,6 @@ if __name__ == "__main__":
         (([30,60,90],), [1,1,0]),
     ]
     for args, expected in cases:
-        got = Solution().dailyTemperatures(*args)
+        # got = Solution().dailyTemperatures(*args)
+        got = SolutionRevisit().dailyTemperatures(*args)
         print("OK " if got == expected else "FAIL", args, got, expected)
