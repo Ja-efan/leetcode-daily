@@ -8,7 +8,7 @@
 ## Stats
 - Start date: 2026-01-12
 - Restart date: 2026-11-01 (2026-02-02 이후 공백 후 재시작)
-- Current streak: 4
+- Current streak: 5
 - Total solved: 65 (E:35 / M:30 / H:0)
 
 ---
@@ -110,6 +110,7 @@
 | 2026-12-27 | 283 | Move Zeroes | Easy | Python | 15 min | `AC` | `Two Pointers` `Array` | 앞에 나온 0의 개수만큼 0이 아닌 값을 당기고 남은 뒤쪽을 0으로 채웠다 |
 | 2026-12-28 | 213 | House Robber II | Medium | Python | 20 min | `AC` | `DP` | 첫 집을 뺀 경우와 마지막 집을 뺀 경우로 나눠 각각 DP로 구하고 큰 값을 골랐다 |
 | 2026-12-29 | 208 | Implement Trie (Prefix Tree) (복습) | Medium | Python | 20 min | `AC` | `Trie` `Design` | 복습: 노드마다 children dict와 is_end를 두고 글자를 따라 내려가는 Trie로 구현했다 |
+| 2026-12-30 | 739 | Daily Temperatures (복습) | Medium | Python | 15 min | `AC` | `Stack` | 복습: 아직 답을 못 찾은 날짜를 (인덱스, 온도)로 스택에 쌓고, 더 따뜻한 날이 오면 pop하며 일수를 기록했다 |
 
 
 
